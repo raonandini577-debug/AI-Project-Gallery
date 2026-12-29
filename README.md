@@ -86,3 +86,14 @@ The projects in this gallery explore the following technologies:
 - Exploring AI and machine learning applications.
 - Improving problem-solving skills.
 - Practicing version control using Git and GitHub.
+- ## Project Status
+
+| Project | Status |
+|---|---|
+| NimbusLab | Developed – ongoing improvements |
+| InternConnect | Under Development |
+| Online Voting System | Frontend Prototype – In Progress |
+
+## Contribution & Updates
+
+This repository is maintained as a learning portfolio. Updates include documentation improvements, project development, bug fixes, and new features.
