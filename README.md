@@ -39,3 +39,15 @@ More projects, including AI and machine learning work, will be added as they are
 ## Connect
 
 - GitHub: https://github.com/raonandini577-debug
+- ## Project Overview
+
+AI-Project-Gallery is a collection of AI and software development projects designed to explore practical applications of artificial intelligence, machine learning, and modern technologies.
+
+### Project Goals
+- Explore real-world AI applications.
+- Practice machine learning concepts.
+- Improve software development skills.
+- Document project progress and implementation.
+
+### Development Progress
+This repository is continuously updated with improvements, documentation, and new project work.
