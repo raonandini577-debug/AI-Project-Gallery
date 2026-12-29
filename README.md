@@ -66,3 +66,23 @@ AI-Project-Gallery is a collection of AI and software development projects desig
 
 ### Development Progress
 This repository is continuously updated with improvements, documentation, and new project work.
+## Technologies & Tools
+
+The projects in this gallery explore the following technologies:
+
+- Python
+- JavaScript
+- HTML5
+- CSS3
+- React.js
+- Node.js
+- Machine Learning
+- Artificial Intelligence
+- Git and GitHub
+
+## Learning Outcomes
+
+- Understanding practical software development workflows.
+- Exploring AI and machine learning applications.
+- Improving problem-solving skills.
+- Practicing version control using Git and GitHub.
