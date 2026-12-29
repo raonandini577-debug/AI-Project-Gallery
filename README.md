@@ -6,7 +6,7 @@ I'm a B.Tech Computer Science and Engineering student interested in building pra
 
 ## Projects
 
-### 1. NimbusLab – Mini IaaS Cloud Console
+### 1. [NimbusLab – Mini IaaS Cloud Console](https://github.com/raonandini577-debug/nimbuslab)
 - A mini cloud infrastructure management system.
 - Backend: Node.js, Express.js
 - Database: Supabase
