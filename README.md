@@ -22,6 +22,21 @@ I'm a B.Tech Computer Science and Engineering student interested in building pra
 - A web-based voting system project.
 - Technologies: HTML, CSS, JavaScript.
 - Status: Started; development in progress.
+- ## Repository Structure
+
+The repository is organized to keep project information clear and easy to navigate.
+
+- `README.md` – Project descriptions and documentation.
+- `NimbusLab` – Mini IaaS cloud console project.
+- `InternConnect` – Student internship portal project.
+- `Online Voting System` – Frontend voting interface project.
+
+## Future Improvements
+
+- Add detailed project documentation.
+- Include screenshots and demonstrations.
+- Improve code organization.
+- Add new AI and software development projects.
 
 ## Skills & Technologies
 
