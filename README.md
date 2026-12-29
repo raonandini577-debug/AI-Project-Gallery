@@ -97,3 +97,17 @@ The projects in this gallery explore the following technologies:
 ## Contribution & Updates
 
 This repository is maintained as a learning portfolio. Updates include documentation improvements, project development, bug fixes, and new features.
+## How to Explore This Repository
+
+1. Browse the project list in this repository.
+2. Open individual project folders or linked repositories.
+3. Read the project documentation.
+4. Explore the source code and implementation.
+5. Review future updates and improvements.
+
+## Repository Goals
+
+- Build practical AI and software development knowledge.
+- Explore real-world problem-solving applications.
+- Maintain organized project documentation.
+- Track continuous learning and development.
